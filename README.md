@@ -30,4 +30,14 @@ No external frameworks were used to keep the implementation lightweight and fram
 ---
 
 ## 📂 Project Structure
+---
+
+## ▶️ How to Run Locally
+
+This project does not require any dependencies or build tools.
+
+### Steps:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Inscoding/hedamo-frontend-ui-assignment.git
 
